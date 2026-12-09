@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="pp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="pp-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CCFBF1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#pp-bg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+
+  <!-- Contract brackets (API Pact) -->
+  <path d="M74 72 L52 72 L52 184 L74 184" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 72 L204 72 L204 184 L182 184" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Synchronized 3-node heartbeat pulse -->
+  <path d="M68 128 L96 128 L114 92 L138 164 L158 112 L170 128 L188 128" fill="none" stroke="url(#pp-pulse)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="128" r="7" fill="#FFFFFF"/>
+  <circle cx="170" cy="128" r="7" fill="#FFFFFF"/>
+</svg>

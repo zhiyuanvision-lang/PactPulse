@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zhiyuanvision-lang/pactpulse",
+  "title": "API Client, OpenAPI Drift & Mock · PactPulse",
+  "description": "Local API client, 3-way OpenAPI drift detector, SSE runner, and deterministic 127.0.0.1 mock server.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/pactpulse.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/PactPulse/main/packages/vscode/images/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/zhiyuanvision-lang/PactPulse",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "pactpulse-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.0 (2026-12-09)
+
+- Initial release of **API Client, OpenAPI Drift & Mock · PactPulse** across VS Code, Open VSX, Cursor, Claude Code, Codex, DeepSeek Harness (`dsh-pactpulse`), and Google Antigravity.
+- 3-way static contract drift detector across Backend routes (Express, Fastify, Next.js App Router, NestJS, FastAPI, Go Gin) ↔ OpenAPI 3.x (JSON & YAML) ↔ Frontend callers (`fetch`, `axios`), reporting `0..100` sync score and `<pactpulse_brief>`.
+- Local `.http` / REST & SSE request runner with chunk timeline and automatic `Authorization` / `x-api-key` secret masking.
+- Deterministic ephemeral `127.0.0.1` OpenAPI mock server with schema fixtures and status overrides.
+- 7-day full free trial, then one-time Pro purchase (¥49.9 / $24.9, no subscription).

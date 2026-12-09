@@ -1,0 +1,18 @@
+{
+  "displayName": "本地接口调试与契约防漂移 · PactPulse",
+  "description": "本地接口调试与契约防漂移工具：100% 本机静态对比后端路由、OpenAPI 3.x 与前端调用，拦截字段漂移与漏参，内置 .http/SSE 调试台与 127.0.0.1 本地 Mock。",
+  "pactpulse.openStudio.title": "PactPulse: 打开契约防漂移与接口调试台",
+  "pactpulse.checkDrift.title": "PactPulse: 立即检查三端契约漂移",
+  "pactpulse.rateExtension.title": "PactPulse: 五星好评鼓励 ⭐",
+  "walkthrough.title": "30 秒上手 PactPulse 三端契约防漂移与本地 Mock",
+  "walkthrough.description": "无需上云或手写繁琐用例，本机一键对齐后端路由、OpenAPI 3.x 与前端 fetch/axios 调用方。",
+  "walkthrough.stepScan.title": "1. 一键扫描后端路由、OpenAPI 与前端调用方",
+  "walkthrough.stepScan.description": "支持 Express、Fastify、Next.js、NestJS、FastAPI 与 Go Gin，自动识别字段大小写漂移、必填参数缺失与 HTTP 方法冲突。\n[立即检查契约漂移](command:pactpulse.checkDrift)",
+  "walkthrough.stepScan.media": "walkthroughs/step-scan.zh-cn.md",
+  "walkthrough.stepRunner.title": "2. 本地 .http / REST 与 SSE 流式调试",
+  "walkthrough.stepRunner.description": "在工作台直接运行 .http 请求块与 SSE 事件流，请求头中的 Authorization 与 x-api-key 自动脱敏显示。",
+  "walkthrough.stepRunner.media": "walkthroughs/step-runner.zh-cn.md",
+  "walkthrough.stepMock.title": "3. 一键拉起 127.0.0.1 确定性本地 Mock",
+  "walkthrough.stepMock.description": "打开 PactPulse 工作台，按 OpenAPI Schema 启动本地临时 Mock 服务并一键复制 <pactpulse_brief> 给 AI 智能体修复。\n[打开 PactPulse 工作台](command:pactpulse.openStudio)",
+  "walkthrough.stepMock.media": "walkthroughs/step-mock.zh-cn.md"
+}

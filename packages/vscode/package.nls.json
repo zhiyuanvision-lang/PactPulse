@@ -1,0 +1,18 @@
+{
+  "displayName": "API Client, OpenAPI Drift & Mock · PactPulse",
+  "description": "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh.",
+  "pactpulse.openStudio.title": "PactPulse: Open API Drift & Mock Studio",
+  "pactpulse.checkDrift.title": "PactPulse: Check 3-Way Contract Drift Now",
+  "pactpulse.rateExtension.title": "PactPulse: Rate 5 Stars ⭐",
+  "walkthrough.title": "Get Started with PactPulse 3-Way Contract Drift & Mock in 30s",
+  "walkthrough.description": "Catch snake_case vs camelCase mismatches, missing routes, and unhandled 4xx errors before runtime — 100% locally.",
+  "walkthrough.stepScan.title": "1. Scan Backend, OpenAPI & Frontend in One Click",
+  "walkthrough.stepScan.description": "Run PactPulse to align Express, Fastify, Next.js, NestJS, FastAPI, or Gin routes against OpenAPI 3.x and fetch/axios callers.\n[Check 3-Way Drift Now](command:pactpulse.checkDrift)",
+  "walkthrough.stepScan.media": "walkthroughs/step-scan.en.md",
+  "walkthrough.stepRunner.title": "2. Debug .http, REST & SSE Streams Locally",
+  "walkthrough.stepRunner.description": "Test endpoints with .http files or direct requests in the Studio UI. Authorization and x-api-key headers are masked automatically.",
+  "walkthrough.stepRunner.media": "walkthroughs/step-runner.en.md",
+  "walkthrough.stepMock.title": "3. Spin Up a Deterministic 127.0.0.1 OpenAPI Mock Server",
+  "walkthrough.stepMock.description": "Open PactPulse Studio to launch an ephemeral local mock server from your OpenAPI schemas and copy a <pactpulse_brief> for your coding agent.\n[Open PactPulse Studio](command:pactpulse.openStudio)",
+  "walkthrough.stepMock.media": "walkthroughs/step-mock.en.md"
+}

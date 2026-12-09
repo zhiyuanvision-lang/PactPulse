@@ -1,0 +1,53 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pactpulse",
+  "displayName": "API Client, OpenAPI Drift & Mock · PactPulse",
+  "version": "0.1.0",
+  "description": "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use PactPulse in the current workspace",
+    "Run PactPulse on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/pactpulse.html",
+  "repository": "https://github.com/zhiyuanvision-lang/PactPulse",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "api client",
+    "openapi",
+    "swagger",
+    "contract testing",
+    "api drift",
+    "mock server",
+    "rest client",
+    "http client",
+    "sse",
+    "server-sent events",
+    "express",
+    "fastify",
+    "nextjs",
+    "nestjs",
+    "fastapi",
+    "gin",
+    "postman alternative",
+    "bruno alternative",
+    "hoppscotch",
+    "apifox",
+    "prism",
+    "cursor",
+    "claude",
+    "claude code",
+    "codex",
+    "deepseek",
+    "mcp",
+    "接口调试",
+    "契约测试",
+    "接口mock",
+    "pactpulse"
+  ]
+}
