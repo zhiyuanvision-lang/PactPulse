@@ -1,4 +1,4 @@
-# API Client, OpenAPI Drift & Mock · PactPulse
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 PactPulse provides structured 3-way API contract alignment (Backend routes ↔ OpenAPI 3.x ↔ Frontend callers), local `.http` / REST & SSE workflow conventions, and deterministic OpenAPI mock patterns for coding agents.
 

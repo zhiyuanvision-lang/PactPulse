@@ -1,6 +1,6 @@
 {
-  "displayName": "API Client, OpenAPI Drift & Mock · PactPulse",
-  "description": "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh.",
+  "displayName": "API Contract Drift & OpenAPI Mock · PactPulse",
+  "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local.",
   "pactpulse.openStudio.title": "PactPulse: Open API Drift & Mock Studio",
   "pactpulse.checkDrift.title": "PactPulse: Check 3-Way Contract Drift Now",
   "pactpulse.rateExtension.title": "PactPulse: Rate 5 Stars ⭐",

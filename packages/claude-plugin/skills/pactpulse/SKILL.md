@@ -3,7 +3,7 @@ name: pactpulse
 description: Align backend routes, OpenAPI 3.x specs, and frontend API callers with 3-way contract drift analysis, .http/SSE verification conventions, and deterministic local mocking.
 ---
 
-# API Client, OpenAPI Drift & Mock · PactPulse
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 PactPulse keeps backend endpoints, OpenAPI 3.x specifications, and frontend `fetch`/`axios` callers synchronized before runtime failures occur.
 

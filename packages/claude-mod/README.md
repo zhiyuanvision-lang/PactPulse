@@ -1,4 +1,4 @@
-# API Client, OpenAPI Drift & Mock · PactPulse
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 Full local plugin package for Claude Code (including bundled `bin/pactpulse.cjs` and `.mcp.json`).
 

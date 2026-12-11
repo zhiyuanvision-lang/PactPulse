@@ -1,6 +1,4 @@
-# API Client, OpenAPI Drift & Mock · PactPulse
-
-[![zhiyuanvision-lang/PactPulse MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/PactPulse/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/PactPulse)
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 > **Catch API contract drift before runtime: statically align Backend routes, OpenAPI 3.x specs, and Frontend callers, debug `.http` & SSE streams with automatic secret masking, and spin up a deterministic `127.0.0.1` mock server — 100% locally with zero cloud or LLM cost.**
 
@@ -25,7 +23,7 @@ npx -y pactpulse-mcp@latest install --hosts antigravity
 
 ### VS Code / Cursor / Windsurf / TRAE
 
-Install **API Client, OpenAPI Drift & Mock · PactPulse** (`inkmap.pactpulse-vscode`) from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=inkmap.pactpulse-vscode) or [Open VSX](https://open-vsx.org/extension/inkmap/pactpulse-vscode) (or install `pactpulse-<version>.vsix` from [GitHub Releases](https://github.com/zhiyuanvision-lang/PactPulse/releases/latest)).
+Install **API Contract Drift & OpenAPI Mock · PactPulse** (`inkmap.pactpulse-vscode`) from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=inkmap.pactpulse-vscode) or [Open VSX](https://open-vsx.org/extension/inkmap/pactpulse-vscode) (or install `pactpulse-<version>.vsix` from [GitHub Releases](https://github.com/zhiyuanvision-lang/PactPulse/releases/latest)).
 
 ### ChatGPT & OpenAI Codex (Universal Agent Plugin & GitHub Marketplace)
 

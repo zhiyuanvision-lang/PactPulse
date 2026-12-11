@@ -2986,7 +2986,7 @@ var require_compile = __commonJS({
       const schOrFunc = root.refs[ref];
       if (schOrFunc)
         return schOrFunc;
-      let _sch = resolve4.call(this, root, ref);
+      let _sch = resolve5.call(this, root, ref);
       if (_sch === void 0) {
         const schema = (_a3 = root.localRefs) === null || _a3 === void 0 ? void 0 : _a3[ref];
         const { schemaId } = this.opts;
@@ -3013,7 +3013,7 @@ var require_compile = __commonJS({
     function sameSchemaEnv(s1, s2) {
       return s1.schema === s2.schema && s1.root === s2.root && s1.baseId === s2.baseId;
     }
-    function resolve4(root, ref) {
+    function resolve5(root, ref) {
       let sch;
       while (typeof (sch = this.refs[ref]) == "string")
         ref = sch;
@@ -3877,7 +3877,7 @@ var require_fast_uri = __commonJS({
       }
       return uri;
     }
-    function resolve4(baseURI, relativeURI, options) {
+    function resolve5(baseURI, relativeURI, options) {
       const schemelessOptions = options ? Object.assign({ scheme: "null" }, options) : { scheme: "null" };
       const {
         parsed: baseParsed,
@@ -4268,7 +4268,7 @@ var require_fast_uri = __commonJS({
     var fastUri = {
       SCHEMES,
       normalize,
-      resolve: resolve4,
+      resolve: resolve5,
       resolveComponent,
       equal,
       serialize,
@@ -8766,19 +8766,33 @@ function applyPromoEvent(state, id, event, form, now, app) {
 // ../../packages/kit-core/dist/products.generated.js
 var GENERATED_PRODUCTS = [
   { id: "archlens", name: "ArchLens", homeDir: ".archlens" },
-  { id: "bothpage", name: "BothPage", homeDir: ".bothpage" },
+  { id: "bidmatch", name: "BidMatch", homeDir: ".bidmatch" },
+  { id: "bothpage", name: "NoteButler", homeDir: ".bothpage" },
+  { id: "citeproof", name: "CiteProof", homeDir: ".citeproof" },
   { id: "claimdiff", name: "ClaimDiff", homeDir: ".claimdiff" },
+  { id: "cvtailor", name: "CVTailor", homeDir: ".cvtailor" },
   { id: "domcraft", name: "DomCraft", homeDir: ".domcraft" },
+  { id: "exampress", name: "ExamPress", homeDir: ".exampress" },
   { id: "glotgrid", name: "GlotGrid", homeDir: ".glotgrid" },
+  { id: "gradenote", name: "GradeNote", homeDir: ".gradenote" },
   { id: "inkmap", name: "Inkmap", homeDir: ".inkmap" },
+  { id: "invosift", name: "InvoSift", homeDir: ".invosift" },
   { id: "keepfix", name: "KeepFix", homeDir: ".keepfix" },
   { id: "pactpulse", name: "PactPulse", homeDir: ".pactpulse" },
+  { id: "payslice", name: "PaySlice", homeDir: ".payslice" },
+  { id: "plaintone", name: "PlainTone", homeDir: ".plaintone" },
   { id: "planvas", name: "Planvas", homeDir: ".planvas" },
   { id: "proofstage", name: "ProofStage", homeDir: ".proofstage" },
+  { id: "redmast", name: "RedMast", homeDir: ".redmast" },
   { id: "schemadock", name: "SchemaDock", homeDir: ".schemadock" },
+  { id: "scorelens", name: "ScoreLens", homeDir: ".scorelens" },
   { id: "sheetforge", name: "SheetForge", homeDir: ".sheetforge" },
   { id: "shipshield", name: "ShipShield", homeDir: ".shipshield" },
+  { id: "thesisfit", name: "ThesisFit", homeDir: ".thesisfit" },
+  { id: "tokenlid", name: "TokenLid", homeDir: ".tokenlid" },
+  { id: "undovault", name: "UndoVault", homeDir: ".undovault" },
   { id: "warmpass", name: "WarmPass", homeDir: ".warmpass" },
+  { id: "welayout", name: "WeLayout", homeDir: ".welayout" },
   { id: "wiredag", name: "WireDag", homeDir: ".wiredag" }
 ];
 
@@ -10330,8 +10344,8 @@ var withoutPicture = (item) => {
   const { image: _image, imageRatio: _ratio, ...plain } = item;
   return plain;
 };
-var pause = (ms) => new Promise((resolve4) => {
-  const timer = setTimeout(() => resolve4(void 0), ms);
+var pause = (ms) => new Promise((resolve5) => {
+  const timer = setTimeout(() => resolve5(void 0), ms);
   timer.unref?.();
 });
 var osName = () => process.platform === "darwin" ? "mac" : process.platform === "win32" ? "win" : process.platform === "linux" ? "linux" : "";
@@ -10674,7 +10688,7 @@ function send(res, status, body, extra = {}) {
   res.end(JSON.stringify(body));
 }
 function readBody(req, limit) {
-  return new Promise((resolve4, reject) => {
+  return new Promise((resolve5, reject) => {
     const tooLarge = () => {
       req.resume();
       reject(new Refusal(413, "The request is too large."));
@@ -10703,7 +10717,7 @@ function readBody(req, limit) {
         const parsed = raw.trim() ? JSON.parse(raw) : {};
         if (!parsed || typeof parsed !== "object" || Array.isArray(parsed))
           throw new Error("not an object");
-        resolve4(parsed);
+        resolve5(parsed);
       } catch {
         reject(new Refusal(400, "The request body must be a JSON object."));
       }
@@ -10928,7 +10942,7 @@ var import_node_path14 = require("node:path");
 // package.json
 var package_default = {
   name: "pactpulse",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend \u2194 OpenAPI \u2194 Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh.",
@@ -10940,10 +10954,10 @@ var package_default = {
     typecheck: "tsc --noEmit",
     test: "npm run build && node --test test/*.test.ts",
     "test:platform": "node ../../packages/kit-test/bin/yunfan-test.mjs",
-    check: "node /tmp/yunfan-release-run/prebuild-gate.mjs check",
-    "check:claude": "node /tmp/yunfan-release-run/prebuild-gate.mjs check:claude",
+    check: "npm run typecheck && npm test && yunfan-release manifests --check && yunfan-release parity",
+    "check:claude": "yunfan-release check-claude-plugin",
     "record:gifs": "node scripts/record-demo-gifs.mjs",
-    "package:release": "node /tmp/yunfan-release-run/prebuild-gate.mjs package:release",
+    "package:release": "node scripts/package-release.mjs",
     "test:kit": "npm run check",
     serve: "node dist/bin/pactpulse.cjs serve",
     bump: "yunfan-release bump",
@@ -19892,7 +19906,7 @@ var recursive = /* @__PURE__ */ new WeakMap();
 var NONE = 0;
 var ASSUMED = 1;
 var PROVEN = 2;
-function isRecursive(inst, stack, resolve4) {
+function isRecursive(inst, stack, resolve5) {
   const cached2 = recursive.get(inst);
   if (cached2 !== void 0)
     return cached2 ? PROVEN : NONE;
@@ -19902,7 +19916,7 @@ function isRecursive(inst, stack, resolve4) {
   let result = NONE;
   const check2 = (child) => {
     if (result !== PROVEN && child?._zod) {
-      const answer = isRecursive(child, stack, resolve4);
+      const answer = isRecursive(child, stack, resolve5);
       if (answer > result)
         result = answer;
     }
@@ -19913,7 +19927,7 @@ function isRecursive(inst, stack, resolve4) {
       const desc = Object.getOwnPropertyDescriptor(sh, key);
       if (spread && !desc.enumerable)
         continue;
-      const child = desc.get ? ASSUMED : desc.value?._zod ? isRecursive(desc.value, stack, resolve4) : NONE;
+      const child = desc.get ? ASSUMED : desc.value?._zod ? isRecursive(desc.value, stack, resolve5) : NONE;
       if (child > answer)
         answer = child;
     }
@@ -19977,7 +19991,7 @@ function isRecursive(inst, stack, resolve4) {
       break;
     // `$ZodLazy` caches its inner on the def, so a resolved edge is followed exactly
     case "lazy": {
-      const inner = def._cachedInner ?? (resolve4 ? inst._zod.innerType : void 0);
+      const inner = def._cachedInner ?? (resolve5 ? inst._zod.innerType : void 0);
       merge2(inner ? isRecursive(inner, stack, false) : ASSUMED);
       break;
     }
@@ -38415,7 +38429,7 @@ var Protocol = class {
           return;
         }
         const pollInterval = task2.pollInterval ?? this._options?.defaultTaskPollInterval ?? 1e3;
-        await new Promise((resolve4) => setTimeout(resolve4, pollInterval));
+        await new Promise((resolve5) => setTimeout(resolve5, pollInterval));
         options?.signal?.throwIfAborted();
       }
     } catch (error62) {
@@ -38432,7 +38446,7 @@ var Protocol = class {
    */
   request(request, resultSchema, options) {
     const { relatedRequestId, resumptionToken, onresumptiontoken, task, relatedTask } = options ?? {};
-    return new Promise((resolve4, reject) => {
+    return new Promise((resolve5, reject) => {
       const earlyReject = (error62) => {
         reject(error62);
       };
@@ -38510,7 +38524,7 @@ var Protocol = class {
           if (!parseResult.success) {
             reject(parseResult.error);
           } else {
-            resolve4(parseResult.data);
+            resolve5(parseResult.data);
           }
         } catch (error62) {
           reject(error62);
@@ -38772,12 +38786,12 @@ var Protocol = class {
       }
     } catch {
     }
-    return new Promise((resolve4, reject) => {
+    return new Promise((resolve5, reject) => {
       if (signal.aborted) {
         reject(new McpError(ErrorCode.InvalidRequest, "Request cancelled"));
         return;
       }
-      const timeoutId = setTimeout(resolve4, interval);
+      const timeoutId = setTimeout(resolve5, interval);
       signal.addEventListener("abort", () => {
         clearTimeout(timeoutId);
         reject(new McpError(ErrorCode.InvalidRequest, "Request cancelled"));
@@ -39917,7 +39931,7 @@ var McpServer = class {
     let task = createTaskResult.task;
     const pollInterval = task.pollInterval ?? 5e3;
     while (task.status !== "completed" && task.status !== "failed" && task.status !== "cancelled") {
-      await new Promise((resolve4) => setTimeout(resolve4, pollInterval));
+      await new Promise((resolve5) => setTimeout(resolve5, pollInterval));
       const updatedTask = await extra.taskStore.getTask(taskId);
       if (!updatedTask) {
         throw new McpError(ErrorCode.InternalError, `Task ${taskId} not found during polling`);
@@ -40581,12 +40595,12 @@ var StdioServerTransport = class {
     this.onclose?.();
   }
   send(message) {
-    return new Promise((resolve4) => {
+    return new Promise((resolve5) => {
       const json2 = serializeMessage(message);
       if (this._stdout.write(json2)) {
-        resolve4();
+        resolve5();
       } else {
-        this._stdout.once("drain", resolve4);
+        this._stdout.once("drain", resolve5);
       }
     });
   }
@@ -41793,6 +41807,14 @@ function detectContractDrift(input2) {
   const spec = input2.openApiSpec ?? (input2.openApiText ? parseOpenApiSpec(input2.openApiText) : void 0);
   const backendRoutes = input2.backendRoutes;
   const frontendCallers = input2.frontendCallers;
+  const found = {
+    backendRoutes: backendRoutes.length,
+    openApiOperations: spec?.operations.length ?? 0,
+    frontendCallers: frontendCallers.length
+  };
+  if (Object.values(found).filter((n) => n > 0).length < 2) {
+    return nothingToCompare(found, input2.scannedFiles ?? 0, spec?.title);
+  }
   const findings = [];
   let seq = 0;
   const pushFinding = (f) => {
@@ -42122,7 +42144,7 @@ function detectContractDrift(input2) {
     else infoCount++;
     penalty += severityWeight[f.severity];
   }
-  const syncScore = matrix.length === 0 ? 100 : Math.max(0, Math.min(100, 100 - penalty));
+  const syncScore = Math.max(0, Math.min(100, 100 - penalty));
   const alignedRoutes = matrix.filter((r) => r.status === "synced").length;
   const briefLines = [
     `<pactpulse_brief score="${syncScore}/100" routes="${matrix.length}" aligned="${alignedRoutes}" errors="${errorCount}" warnings="${warningCount}">`,
@@ -42147,11 +42169,32 @@ function detectContractDrift(input2) {
   report.markdown = formatDriftMarkdown(report);
   return report;
 }
+function nothingToCompareText(found, scannedFiles) {
+  return `Nothing to compare: found ${found.backendRoutes} backend route(s), ${found.openApiOperations} OpenAPI operation(s) and ${found.frontendCallers} frontend caller(s) in ${scannedFiles} scanned file(s). At least two of the three are needed, so no sync score was given. Check the repository path, or pass the OpenAPI spec.`;
+}
+function nothingToCompare(found, scannedFiles, title) {
+  const report = {
+    syncScore: null,
+    nothingToCompare: found,
+    summary: { totalRoutes: 0, alignedRoutes: 0, errorCount: 0, warningCount: 0, infoCount: 0 },
+    findings: [],
+    matrix: [],
+    scannedFiles,
+    ...title && { openApiTitle: title },
+    agentBrief: [
+      `<pactpulse_brief score="n/a" status="nothing_to_compare">`,
+      `- ${nothingToCompareText(found, scannedFiles)}`,
+      "</pactpulse_brief>"
+    ].join("\n")
+  };
+  report.markdown = formatDriftMarkdown(report);
+  return report;
+}
 function formatDriftMarkdown(report, options = {}) {
   const lines = [
-    `# API Contract Drift Report (Sync Score: ${report.syncScore}/100)`,
+    `# API Contract Drift Report (Sync Score: ${report.syncScore === null ? "n/a" : `${report.syncScore}/100`})`,
     ``,
-    `- **Routes**: ${report.summary.totalRoutes} total \xB7 ${report.summary.alignedRoutes} synced \xB7 ${report.summary.errorCount} error(s) \xB7 ${report.summary.warningCount} warning(s)`,
+    report.nothingToCompare ? nothingToCompareText(report.nothingToCompare, report.scannedFiles) : `- **Routes**: ${report.summary.totalRoutes} total \xB7 ${report.summary.alignedRoutes} synced \xB7 ${report.summary.errorCount} error(s) \xB7 ${report.summary.warningCount} warning(s)`,
     ``
   ];
   if (report.findings.length > 0) {
@@ -42350,9 +42393,9 @@ data: ${typeof ev === "string" ? ev : JSON.stringify(ev)}
       });
       res.end(typeof body === "string" ? body : JSON.stringify(body, null, 2));
     });
-    await new Promise((resolve4, reject) => {
+    await new Promise((resolve5, reject) => {
       server.once("error", reject);
-      server.listen(options.port ?? 0, "127.0.0.1", resolve4);
+      server.listen(options.port ?? 0, "127.0.0.1", resolve5);
     });
     const addr = server.address();
     this.server = server;
@@ -42367,7 +42410,7 @@ data: ${typeof ev === "string" ? ev : JSON.stringify(ev)}
     this.boundPort = void 0;
     this.boundUrl = void 0;
     srv.closeAllConnections();
-    await new Promise((resolve4) => srv.close(() => resolve4()));
+    await new Promise((resolve5) => srv.close(() => resolve5()));
     return this.status();
   }
 };
@@ -42568,6 +42611,17 @@ GET http://127.0.0.1:8787/api/orders/ord_1001/stream
 Accept: text/event-stream
 `
 };
+var InputError = class extends Error {
+  constructor(message) {
+    super(message);
+    this.name = "InputError";
+  }
+};
+function assertRepoDir(repoPath) {
+  const stat2 = (0, import_node_fs14.statSync)(repoPath, { throwIfNoEntry: false });
+  if (!stat2) throw new InputError(`Repository path does not exist: ${repoPath}`);
+  if (!stat2.isDirectory()) throw new InputError(`Repository path is not a directory: ${repoPath}`);
+}
 function runScan(options) {
   if (options.demo) {
     const res = scanSources(DEMO_BUNDLE.files, "(demo)");
@@ -42578,6 +42632,7 @@ function runScan(options) {
     return scanSources(options.files, options.repoPath);
   }
   if (options.repoPath) {
+    assertRepoDir(options.repoPath);
     return scanRepository(options.repoPath);
   }
   throw new Error("Pass repoPath, files, or demo=true to scan endpoints.");
@@ -42597,17 +42652,14 @@ function resolveOpenApiInput(options) {
       spec: parseOpenApiSpec(options.openApiText, options.openApiPath ?? "inline-openapi")
     };
   }
-  if (options.openApiPath && options.repoPath) {
-    const candidate = options.openApiPath.startsWith("/") ? options.openApiPath : (0, import_node_path17.join)(options.repoPath, options.openApiPath);
-    if ((0, import_node_fs14.existsSync)(candidate)) {
-      const text3 = (0, import_node_fs14.readFileSync)(candidate, "utf8");
-      return { text: text3, file: candidate, spec: parseOpenApiSpec(text3, candidate) };
-    }
-  } else if (options.openApiPath && (0, import_node_fs14.existsSync)(options.openApiPath)) {
-    const text3 = (0, import_node_fs14.readFileSync)(options.openApiPath, "utf8");
-    return { text: text3, file: options.openApiPath, spec: parseOpenApiSpec(text3, options.openApiPath) };
+  if (options.openApiPath) {
+    const candidate = options.repoPath ? (0, import_node_path17.resolve)(options.repoPath, options.openApiPath) : options.openApiPath;
+    if (!(0, import_node_fs14.existsSync)(candidate)) throw new InputError(`OpenAPI spec not found: ${candidate}`);
+    const text3 = (0, import_node_fs14.readFileSync)(candidate, "utf8");
+    return { text: text3, file: candidate, spec: parseOpenApiSpec(text3, candidate) };
   }
   if (options.repoPath) {
+    assertRepoDir(options.repoPath);
     const scan = scanRepository(options.repoPath);
     const firstSpec = scan.openApiSpecs[0];
     if (firstSpec) {
@@ -43119,7 +43171,7 @@ async function startServer(options) {
       }
       sendJson(res, 404, { error: "not found" });
     } catch (error62) {
-      const status = error62 instanceof HttpRequestError ? error62.status : 500;
+      const status = error62 instanceof HttpRequestError ? error62.status : error62 instanceof InputError ? 400 : 500;
       if (!res.headersSent) sendJson(res, status, { error: error62 instanceof Error ? error62.message : String(error62) });
       else res.end();
     }
@@ -43295,7 +43347,7 @@ async function runCli(argv = process.argv.slice(2), machine = thisMachine()) {
         process.stdout.write(`${report.agentBrief}
 `);
       }
-      return 0;
+      return !values.demo && (report.syncScore === null || report.summary.errorCount > 0) ? 1 : 0;
     }
     if (command === "mock") {
       const port = Number(values.port ?? 0);

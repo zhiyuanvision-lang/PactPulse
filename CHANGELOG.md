@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-11)
+
+- New store title "API Contract Drift & OpenAPI Mock · PactPulse", with a description and search keywords picked by what people type in each store.
+- Refreshed demo GIFs and social preview.
+- A missing path, or nothing to compare, no longer scores 100.
+
 ## 0.1.0 (2026-12-09)
 
 - Initial release of **API Client, OpenAPI Drift & Mock · PactPulse** across VS Code, Open VSX, Cursor, Claude Code, Codex, DeepSeek Harness (`dsh-pactpulse`), and Google Antigravity.

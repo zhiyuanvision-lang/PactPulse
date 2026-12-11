@@ -1,4 +1,4 @@
-# API Client, OpenAPI Drift & Mock · PactPulse
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 **Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend routes ↔ OpenAPI ↔ Frontend callers), SSE/HTTP runner with secret masking, and deterministic `127.0.0.1` mock server.**
 
