@@ -1,5 +1,7 @@
 # API Client, OpenAPI Drift & Mock · PactPulse
 
+[![zhiyuanvision-lang/PactPulse MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/PactPulse/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/PactPulse)
+
 > **Catch API contract drift before runtime: statically align Backend routes, OpenAPI 3.x specs, and Frontend callers, debug `.http` & SSE streams with automatic secret masking, and spin up a deterministic `127.0.0.1` mock server — 100% locally with zero cloud or LLM cost.**
 
 ![PactPulse Demo](assets/demo-pactpulse-en.gif)
